@@ -1,17 +1,3 @@
-// Package main implements a REST service that fetches and renders web pages
-// with a headless browser, extracts the main article content and metadata
-// using go-readability, normalises the HTML for Markdown conversion, and
-// produces GitHub‑Flavoured Markdown.  The service exposes a single
-// endpoint which accepts a JSON payload describing the URL to convert and
-// various fidelity knobs.  It returns a JSON object with the generated
-// Markdown and parsed metadata.
-//
-// The implementation aims to be idiomatic Go: impure operations (such as
-// network and browser interactions) are encapsulated in dedicated
-// functions, while pure transformations remain testable and deterministic.
-// The code favours explicit error handling, minimal global state, and
-// functional helpers where appropriate.  Modern Go features such as
-// generics (introduced in Go 1.18) are leveraged for small utilities.
 package main
 
 import (
